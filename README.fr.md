@@ -1,5 +1,7 @@
 # Alexander Grothendieck, *La Longue Marche à travers la théorie de Galois* (1981) : transcription
 
+**À lire en ligne :** La Longue Marche ([français](https://kokunoyumeto.github.io/ega-fga-sga/fr/longue-marche/), [anglais](https://kokunoyumeto.github.io/ega-fga-sga/en/longue-marche/)). Sur le site, chaque énoncé et chaque paragraphe numéroté a sa propre adresse, les renvois sont des liens et le texte se cherche ; le site est construit à partir de ce dépôt.
+
 Une transcription diplomatique en LaTeX du manuscrit de Grothendieck *La Longue Marche à travers la théorie de
 Galois*, faite à partir des scans des archives de l'Université de Montpellier (cotes 140-1 à 140-4, 1 588 pages
 numérisées), avec des notes de recherche sur les mathématiques. C'est une édition initiale : tout le manuscrit est
