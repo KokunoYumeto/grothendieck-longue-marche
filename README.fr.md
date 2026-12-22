@@ -4,8 +4,15 @@
 
 Une transcription diplomatique en LaTeX du manuscrit de Grothendieck *La Longue Marche à travers la théorie de
 Galois*, faite à partir des scans des archives de l'Université de Montpellier (cotes 140-1 à 140-4, 1 588 pages
-numérisées), avec des notes de recherche sur les mathématiques. C'est une édition initiale : tout le manuscrit est
-transcrit en premier jet, et la transcription est en cours de vérification page par page sur les scans.
+numérisées), avec des notes de recherche sur les mathématiques. Tout le manuscrit est transcrit, et chaque ligne a été
+relue une seconde fois sur les scans.
+
+**L'édition la plus récente est le Livre III de notre édition des archives de Montpellier** (22 décembre 2026), où *La Longue
+Marche* est le chapitre III.3 : en français, p. 194–898 de l'[édition de lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_FR_lecture.pdf)
+([édition complète](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_FR_complet.pdf)) ; en anglais, p. 196–907 de la
+[reading edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_EN_reading.pdf)
+([full edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_EN_full.pdf)). Chaque passage douteux recensé y a été revu sur les scans, et tranché ou laissé
+marqué. Ce dépôt garde le chemin qui y mène : les deux passes, les notes de recherche, la méthode et les lecteurs de novembre.
 
 [English version](README.md)
 
@@ -15,8 +22,8 @@ Une traduction anglaise de tout le manuscrit (245 unités, 1 588 scans ; traduit
 
 - **Lecteurs composés, version de travail (14 novembre 2026)** : cinq lecteurs et deux maîtres annotés, en français et
   en anglais (diplomatique, corrigé avec apparat, texte de lecture), dans les
-  [Releases](../../releases/tag/lm-readers-working-draft-2026-11-14). Le texte est établi ; la composition est en cours
-  d'achèvement, et une édition achevée les remplacera.
+  [Releases](../../releases/tag/lm-readers-working-draft-2026-11-14). Ils restent ici comme
+  l'état de ce jour-là ; l'édition plus récente est le Livre III des archives (ci-dessus).
 - **Lecteurs provisoires**, un PDF par fichier d'archive, dans les [Releases](../../releases) : cote 140-2 (pages
   1–292 du manuscrit), 140-3 (pages 293–650), 140-4 (pages 650bis–787) et 140-1 (un brouillon). Chaque partie
   utilise le meilleur texte disponible ; [reader/READER_SOURCES.md](reader/READER_SOURCES.md) indique lequel.

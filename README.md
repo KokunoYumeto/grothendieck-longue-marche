@@ -4,12 +4,19 @@
 
 A diplomatic LaTeX transcription of Grothendieck's manuscript *La Longue Marche à travers la théorie de Galois*,
 made from the scans of the Université de Montpellier archive (cotes 140-1 to 140-4, 1,588 scan pages), with
-research notes on the mathematics. This is an initial edition: the whole manuscript is transcribed in a first pass,
-and the transcription is being checked page by page against the scans.
+research notes on the mathematics. The whole manuscript has been transcribed, and every line has been read a second time
+against the scans.
+
+**The newest edition is Book III of our edition of the Montpellier archive** (22 December 2026), where *La Longue Marche* is
+chapter III.3: in English on pp. 196–907 of the [reading edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_EN_reading.pdf)
+([full edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_EN_full.pdf)), in French on pp. 194–898 of the
+[édition de lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_FR_lecture.pdf)
+([édition complète](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_FR_complet.pdf)). Every listed doubtful place has been looked at again on the scans there, and either decided or left
+marked. This repository keeps the way to that text: the two passes, the research notes, the method and the readers of November.
 
 [Version française](README.fr.md)
 
-## Which book to read (typeset readers, working draft)
+## The readers of 14 November 2026
 
 *La Longue Marche* comes here in seven books, all made from one checked French transcription and one checked English translation. **Start with the English reading text** (`LM_EN_reading.pdf`), or the French one (`LM_FR_texte_de_lecture.pdf`) if you read French.
 
@@ -48,8 +55,8 @@ measure what is left.
 
 - **Typeset readers, working draft (14 November 2026)**: five readers and two annotated masters, French and English
   (diplomatic, corrected with apparatus, reading text), under
-  [Releases](../../releases/tag/lm-readers-working-draft-2026-11-14). The text is settled; the typesetting is still
-  being finished, and a finished edition will replace them.
+  [Releases](../../releases/tag/lm-readers-working-draft-2026-11-14). They stay here as the
+  state of that day; the newer edition is Book III of the archive (above).
 - **Draft readers**, one PDF per archive file, under [Releases](../../releases): cote 140-2 (manuscript pages 1–292),
   140-3 (pages 293–650), 140-4 (pages 650bis–787) and 140-1 (a draft). Each part uses the best text available;
   [reader/READER_SOURCES.md](reader/READER_SOURCES.md) says which.
@@ -87,7 +94,7 @@ An English translation of the whole manuscript: all 245 units of the transcripti
   (English translation, 13 November 2026). Its LaTeX source is
   [reader/LaLongueMarche_English.tex](reader/LaLongueMarche_English.tex). It is a draft: the packages set one
   after another, with provisional typesetting (a wide formula or diagram is reduced or turned on its side, a long
-  marginal note is set in the text block). A typeset reader will replace it.
+  marginal note is set in the text block). The typeset English text is in Book III of the archive (above).
 - `translation/en/`: the English of each package of scans, as LaTeX (116 files).
 - [methodology/translation_en/](methodology/translation_en/README.md): how it was translated and checked, with the
   prompts, the scripts, the checks (every fix and every waiver) and the run reports.
