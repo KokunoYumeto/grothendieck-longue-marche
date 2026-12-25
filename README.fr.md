@@ -7,12 +7,7 @@ Galois*, faite à partir des scans des archives de l'Université de Montpellier 
 numérisées), avec des notes de recherche sur les mathématiques. Tout le manuscrit est transcrit, et chaque ligne a été
 relue une seconde fois sur les scans.
 
-**L'édition la plus récente est le Livre III de notre édition des archives de Montpellier** (22 décembre 2026), où *La Longue
-Marche* est le chapitre III.3 : en français, p. 194–898 de l'[édition de lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_FR_lecture.pdf)
-([édition complète](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_FR_complet.pdf)) ; en anglais, p. 196–907 de la
-[reading edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_EN_reading.pdf)
-([full edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-5/III_EN_full.pdf)). Chaque passage douteux recensé y a été revu sur les scans, et tranché ou laissé
-marqué. Ce dépôt garde le chemin qui y mène : les deux passes, les notes de recherche, la méthode et les lecteurs de novembre.
+**L'édition la plus récente est le Livre III de notre édition des archives de Montpellier** ([édition 17](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-17), 25 décembre 2026 ; [lecteur en ligne des archives](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/fr/III/)), où *La Longue Marche* est le chapitre III.3 : en français, p. 194–898 de l'[édition de lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_FR_lecture.pdf) (p. 209–982 de l'[édition complète](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_FR_complet.pdf)) ; en anglais, p. 196–907 de la [reading edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_EN_reading.pdf) (p. 210–991 de la [full edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_EN_full.pdf)). Le Livre III est achevé : chaque passage douteux recensé a été tranché sur les scans et chaque page lue une seule fois a été relue intégralement. Ce dépôt garde le chemin qui y mène : les deux passes, les notes de recherche, la méthode et les lecteurs de novembre.
 
 [English version](README.md)
 
