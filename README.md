@@ -1,13 +1,25 @@
 # Alexander Grothendieck, *La Longue Marche à travers la théorie de Galois* (1981): transcription
 
-**Read online:** La Longue Marche ([French](https://kokunoyumeto.github.io/ega-fga-sga/fr/longue-marche/), [English](https://kokunoyumeto.github.io/ega-fga-sga/en/longue-marche/)). On the website each statement and numbered paragraph has its own address, the references are links and the text can be searched; the site is built from this repository.
+## Read online & download PDFs (Edition 18, finished — 25 December 2026)
+
+Book III of the Montpellier archive (where *La Longue Marche*, cotes `140-1` to `140-4`, 1,583 scan pages, is Chapter III.3) is **finished**: every listed doubtful place has been decided against the Montpellier scans and every single-read page has been read a second time line by line.
+
+- **Read online (finished Edition 18, inline & searchable, with scan links and reading/full toggle):**
+  - **[Work hub & parts (English)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/longue-marche/)** · **[Page de l'œuvre (français)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/fr/longue-marche/)**
+  - Direct parts (EN): [Draft (140-1)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/III/140-1/) · [Part I (140-2)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/III/140-2/) · [Part II (140-3)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/III/140-3/) · [Continuation (140-4)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/III/140-4/)
+- **Download standalone Edition-18 PDFs** (release [`edition-2026-12-25`](https://github.com/KokunoYumeto/grothendieck-longue-marche/releases/tag/edition-2026-12-25), identical to Chapter III.3 of Book III in [`edition-18`](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-18)):
+
+| Language | Reading edition (deletions omitted) | Full edition (deletions, alternatives, margin notes) |
+|---|---|---|
+| **English** | [![EN reading 723 pp.](https://img.shields.io/badge/EN%20reading-723%20pp.%20%7C%2010.8%20MB-1a7f37?style=flat-square)](https://github.com/KokunoYumeto/grothendieck-longue-marche/releases/download/edition-2026-12-25/La_Longue_Marche_EN_reading.pdf) | [![EN full 793 pp.](https://img.shields.io/badge/EN%20full-793%20pp.%20%7C%2012.7%20MB-1a7f37?style=flat-square)](https://github.com/KokunoYumeto/grothendieck-longue-marche/releases/download/edition-2026-12-25/La_Longue_Marche_EN_full.pdf) |
+| **Français** | [![FR lecture 716 pp.](https://img.shields.io/badge/FR%20lecture-716%20pp.%20%7C%2010.7%20MB-1f6feb?style=flat-square)](https://github.com/KokunoYumeto/grothendieck-longue-marche/releases/download/edition-2026-12-25/La_Longue_Marche_FR_lecture.pdf) | [![FR complet 785 pp.](https://img.shields.io/badge/FR%20complet-785%20pp.%20%7C%2012.7%20MB-1f6feb?style=flat-square)](https://github.com/KokunoYumeto/grothendieck-longue-marche/releases/download/edition-2026-12-25/La_Longue_Marche_FR_complet.pdf) |
+
+- **Synchronized Edition-18 LaTeX sources (per-page FR & EN):** [`edition_18/`](edition_18/README.md) (all 1,583 pages of cotes `140-1` to `140-4`).
+- **Earlier 14 November 2026 statement-indexed edition (with numbered statement anchors & cross-references across EGA/SGA):** [English (`ega-fga-sga`)](https://kokunoyumeto.github.io/ega-fga-sga/en/longue-marche/) · [Français (`ega-fga-sga`)](https://kokunoyumeto.github.io/ega-fga-sga/fr/longue-marche/). This repository also keeps the historical November two-pass transcription, research notes, method and 14 November working-draft readers below.
 
 A diplomatic LaTeX transcription of Grothendieck's manuscript *La Longue Marche à travers la théorie de Galois*,
 made from the scans of the Université de Montpellier archive (cotes 140-1 to 140-4, 1,588 scan pages), with
-research notes on the mathematics. The whole manuscript has been transcribed, and every line has been read a second time
-against the scans.
-
-**The newest edition is Book III of our edition of the Montpellier archive** ([edition-17](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-17), 25 December 2026; [online archive reader](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/III/)), where *La Longue Marche* is chapter III.3: in English on pp. 196–907 of the [reading edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_EN_reading.pdf) (pp. 210–991 of the [full edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_EN_full.pdf)), in French on pp. 194–898 of the [édition de lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_FR_lecture.pdf) (pp. 209–982 of the [édition complète](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_FR_complet.pdf)). Book III is finished: every listed doubtful place has been decided on the scans and every single-read page has been read a second time in full. This repository keeps the way to that text: the two passes, the research notes, the method and the readers of November.
+research notes on the mathematics. Everything here is AI-produced.
 
 [Version française](README.fr.md)
 

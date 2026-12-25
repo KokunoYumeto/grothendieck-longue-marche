@@ -1,13 +1,25 @@
 # Alexander Grothendieck, *La Longue Marche à travers la théorie de Galois* (1981) : transcription
 
-**À lire en ligne :** La Longue Marche ([français](https://kokunoyumeto.github.io/ega-fga-sga/fr/longue-marche/), [anglais](https://kokunoyumeto.github.io/ega-fga-sga/en/longue-marche/)). Sur le site, chaque énoncé et chaque paragraphe numéroté a sa propre adresse, les renvois sont des liens et le texte se cherche ; le site est construit à partir de ce dépôt.
+## Lire en ligne et télécharger les PDF (édition 18, achevée — 25 décembre 2026)
+
+Le Livre III des archives de Montpellier (où *La Longue Marche*, cotes `140-1` à `140-4`, 1 583 pages scannées, forme le chapitre III.3) est **achevé** : chaque passage douteux recensé a été tranché sur les scans de Montpellier et chaque page lue une seule fois a été relue ligne par ligne.
+
+- **Lire en ligne (édition 18 achevée, texte intégral et recherche plein texte, liens vers chaque scan et bascule lecture/complet) :**
+  - **[Page de l'œuvre et parties (français)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/fr/longue-marche/)** · **[Work hub (English)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/en/longue-marche/)**
+  - Accès direct par partie (FR) : [Brouillon (140-1)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/fr/III/140-1/) · [1re partie (140-2)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/fr/III/140-2/) · [2e partie (140-3)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/fr/III/140-3/) · [Suite (140-4)](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/fr/III/140-4/)
+- **Télécharger les PDF séparés de l'édition 18** (release [`edition-2026-12-25`](https://github.com/KokunoYumeto/grothendieck-longue-marche/releases/tag/edition-2026-12-25), identiques au chapitre III.3 du Livre III dans [`edition-18`](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-18)) :
+
+| Langue | Édition de lecture (ratures omises) | Édition complète (ratures, variantes, notes marginales) |
+|---|---|---|
+| **Français** | [![FR lecture 716 pp.](https://img.shields.io/badge/FR%20lecture-716%20pp.%20%7C%2010.7%20MB-1f6feb?style=flat-square)](https://github.com/KokunoYumeto/grothendieck-longue-marche/releases/download/edition-2026-12-25/La_Longue_Marche_FR_lecture.pdf) | [![FR complet 785 pp.](https://img.shields.io/badge/FR%20complet-785%20pp.%20%7C%2012.7%20MB-1f6feb?style=flat-square)](https://github.com/KokunoYumeto/grothendieck-longue-marche/releases/download/edition-2026-12-25/La_Longue_Marche_FR_complet.pdf) |
+| **English** | [![EN reading 723 pp.](https://img.shields.io/badge/EN%20reading-723%20pp.%20%7C%2010.8%20MB-1a7f37?style=flat-square)](https://github.com/KokunoYumeto/grothendieck-longue-marche/releases/download/edition-2026-12-25/La_Longue_Marche_EN_reading.pdf) | [![EN full 793 pp.](https://img.shields.io/badge/EN%20full-793%20pp.%20%7C%2012.7%20MB-1a7f37?style=flat-square)](https://github.com/KokunoYumeto/grothendieck-longue-marche/releases/download/edition-2026-12-25/La_Longue_Marche_EN_full.pdf) |
+
+- **Sources LaTeX synchronisées de l'édition 18 (page par page FR & EN) :** [`edition_18/`](edition_18/README.md) (les 1 583 pages des cotes `140-1` à `140-4`).
+- **Version antérieure du 14 novembre 2026 (avec adresses d'énoncés et renvois EGA/SGA) :** [français (`ega-fga-sga`)](https://kokunoyumeto.github.io/ega-fga-sga/fr/longue-marche/) · [anglais (`ega-fga-sga`)](https://kokunoyumeto.github.io/ega-fga-sga/en/longue-marche/). Ce dépôt conserve aussi ci-dessous les deux passes historiques de novembre, les notes de recherche, la méthode et les lecteurs de travail du 14 novembre.
 
 Une transcription diplomatique en LaTeX du manuscrit de Grothendieck *La Longue Marche à travers la théorie de
 Galois*, faite à partir des scans des archives de l'Université de Montpellier (cotes 140-1 à 140-4, 1 588 pages
-numérisées), avec des notes de recherche sur les mathématiques. Tout le manuscrit est transcrit, et chaque ligne a été
-relue une seconde fois sur les scans.
-
-**L'édition la plus récente est le Livre III de notre édition des archives de Montpellier** ([édition 17](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/tag/edition-17), 25 décembre 2026 ; [lecteur en ligne des archives](https://kokunoyumeto.github.io/grothendieck-montpellier-archive/fr/III/)), où *La Longue Marche* est le chapitre III.3 : en français, p. 194–898 de l'[édition de lecture](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_FR_lecture.pdf) (p. 209–982 de l'[édition complète](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_FR_complet.pdf)) ; en anglais, p. 196–907 de la [reading edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_EN_reading.pdf) (p. 210–991 de la [full edition](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/releases/download/edition-17/III_EN_full.pdf)). Le Livre III est achevé : chaque passage douteux recensé a été tranché sur les scans et chaque page lue une seule fois a été relue intégralement. Ce dépôt garde le chemin qui y mène : les deux passes, les notes de recherche, la méthode et les lecteurs de novembre.
+numérisées), avec des notes de recherche sur les mathématiques. Tout ce qui se trouve ici a été produit par IA.
 
 [English version](README.md)
 
